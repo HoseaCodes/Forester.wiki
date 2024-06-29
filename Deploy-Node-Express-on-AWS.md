@@ -99,8 +99,9 @@ Deploying a Node.js Express app on AWS involves several steps. Here's a general 
   pm2 save
   ```
 
-### 9. Configure Your Domain (Optional)
+### 9. Configure Your Domain & Secure Your App
 - **Route 53**: If you have a domain, you can use Route 53 to configure DNS settings and point your domain to your EC2 instance.
+- **SSL/TLS**: Use Let's Encrypt or another certificate authority to secure your app with HTTPS.
 Configuring your domain with Route 53 and adding SSL to your EC2 instance involves several steps. Here’s a detailed guide:
 
    #### Configure Your Domain with Route 53
@@ -219,8 +220,6 @@ Configuring your domain with Route 53 and adding SSL to your EC2 instance involv
 
     By following these steps, you'll configure your domain with Route 53 and secure your EC2 instance with an SSL certificate using Certbot 
     and Nginx.
-### 10. Secure Your App
-- **SSL/TLS**: Use Let's Encrypt or another certificate authority to secure your app with HTTPS.
 
 ### 11. Monitor and Maintain
 - Regularly update your server and dependencies.
