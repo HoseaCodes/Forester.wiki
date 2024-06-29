@@ -221,7 +221,7 @@ Configuring your domain with Route 53 and adding SSL to your EC2 instance involv
     By following these steps, you'll configure your domain with Route 53 and secure your EC2 instance with an SSL certificate using Certbot 
     and Nginx.
 
-### 11. Monitor and Maintain
+### 10. Monitor and Maintain
 - Regularly update your server and dependencies.
 - Monitor your server using CloudWatch or another monitoring tool.
   
